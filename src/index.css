@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+  --font-geist: "Geist", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", monospace;
+
+  /* We map standard Tailwind colors to extend them with semantic defaults */
+  --color-root: var(--bg-root);
+  --color-sidebar: var(--bg-sidebar);
+  --color-card: var(--bg-card);
+  --color-card-hover: var(--bg-card-hover);
+  --color-input: var(--bg-input);
+  
+  --color-accent-green: var(--accent-green);
+  --color-accent-green-dim: var(--accent-green-dim);
+  --color-accent-red: var(--accent-red);
+  --color-accent-red-dim: var(--accent-red-dim);
+  
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  
+  --color-border-subtle: var(--border);
+  
+  --color-badge-green-bg: var(--badge-green-bg);
+  --color-badge-green-text: var(--badge-green-text);
+  --color-badge-red-bg: var(--badge-red-bg);
+  --color-badge-red-text: var(--badge-red-text);
+}
+
+@layer base {
+
+  :root {
+    --bg-root: #1C1C1E;          /* page background — very dark charcoal, not pure black */
+    --bg-sidebar: #161618;       /* sidebar — slightly darker */
+    --bg-card: #242426;          /* card surfaces */
+    --bg-card-hover: #2A2A2D;    /* card hover state */
+    --bg-input: #2E2E31;         /* inputs, dropdowns */
+    --accent-green: #4ADE80;     /* primary accent — bright lime green (like the chart bar) */
+    --accent-green-dim: #16A34A; /* darker green for backgrounds/badges */
+    --accent-red: #F87171;       /* negative/expense values */
+    --accent-red-dim: #991B1B;   /* red badge background */
+    --text-primary: #F5F5F5;     /* headings, big numbers */
+    --text-secondary: #A1A1AA;   /* labels, sub-text */
+    --text-muted: #6B7280;       /* placeholder, disabled */
+    --border: #303033;           /* subtle borders between cards and sidebar items */
+    --badge-green-bg: #14532D;   /* "Active" badge background */
+    --badge-green-text: #4ADE80;
+    --badge-red-bg: #450A0A;
+    --badge-red-text: #F87171;
+  }
+
+  body {
+    @apply bg-root text-text-primary font-geist antialiased;
+    overflow-x: hidden;
+  }
+}
